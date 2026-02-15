@@ -1,0 +1,62 @@
+
+.trip-container {
+  width: 420px;
+  margin: 60px auto;
+  font-family: Arial, sans-serif;
+}
+
+.trip-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trip-form input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.trip-form button {
+  padding: 10px;
+  font-size: 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.trip-form button:hover {
+  background-color: #0056b3;
+}
+
+.trip-success {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.trip-success h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.trip-success p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.hash {
+  font-size: 12px;
+  word-break: break-all;
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 4px;
+}
